@@ -1,3 +1,5 @@
+open("txtt.txt","w").write("Hello World\nWelcome to PySpark\nBig Data Analytics\n")
+
 from pyspark.sql import SparkSession
 
 spark = SparkSession.builder.appName("word_count").getOrCreate()

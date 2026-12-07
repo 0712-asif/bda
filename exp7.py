@@ -1,3 +1,6 @@
+
+open("Book1.csv","w").write("ID,Name,Marks\n1,asif,85\n2,tushar,90\n3,sentamil,75\n4,shashank,80\n5,Rohith,55\n")
+
 from pyspark.sql import SparkSession
 
 spark = SparkSession.builder.appName("CSV RDD").getOrCreate()
